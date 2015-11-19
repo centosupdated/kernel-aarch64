@@ -3,14 +3,14 @@ RPMBUILD := $(shell if [ -x "/usr/bin/rpmbuild" ]; then echo rpmbuild; \
 REDHAT:=$(shell pwd)
 TOPDIR:=$(shell dirname $(REDHAT))
 MACH :=  $(shell uname -m)
-KVERSION:=3.19.0
+KVERSION:=4.2.0
 GITID:= $(shell git log --max-count=1 --pretty=format:%H)
-RPMVERSION:=3.19.0
+RPMVERSION:=4.2.0
 # marker is git tag which we base off of for exporting patches
-MARKER:=v3.19.0
+MARKER:=v4.2.0
 PREBUILD:=0.
-BUILD:=79
-DIST:=.aa7a
+BUILD:=21
+DIST:=.el7
 SPECFILE:=kernel-aarch64.spec
 RPM:=$(REDHAT)/rpm
 SRPMS:=$(RPM)/SRPMS
@@ -31,6 +31,7 @@ endif
 $(info BUILDID is "$(BUILDID)". Update '$(shell dirname $(REDHAT))/localversion' to change.)
 
 PKGRELEASE:=$(PREBUILD)$(BUILD)$(DIST)$(BUILDID)
+SPECRELEASE:=$(PREBUILD)$(BUILD)%{?dist}$(BUILDID)
 
 TARFILE:=linux-$(KVERSION)-$(PKGRELEASE).tar.xz
 TARBALL:=$(REDHAT)/$(TARFILE)
