@@ -11,7 +11,7 @@ Summary: The Linux kernel
 %global released_kernel 1
 
 %define rpmversion 4.5.0
-%define pkgrelease 15.el7
+%define pkgrelease 15.2.1.el7
 
 # allow pkg_release to have configurable %{?dist} tag
 %define specrelease %%SPECRELEASE%%
@@ -1412,6 +1412,15 @@ fi
 %kernel_variant_files %{with_debug} kernel-debug debug
 
 %changelog
+* Thu Feb 16 2017 Mark Langsdorf <mlangsdo@redhat.com> [4.5.0-15.2.1.el7]
+- [redhat] Shift numbering to -15.2.X for RHELSA 7.3.2 z-stream (Mark Langsdorf)
+- redhat: config: arm64: Configure mlx5 for Ethernet (Christopher Covington) [1413108]
+- arm64: Workaround Falkor erratum E1009 (Christopher Covington) [1421765]
+- arm64: Workaround Falkor erratum E1003 (Christopher Covington) [1421765]
+- arm64: Define Qualcomm Technologies ARMv8 CPU (Christopher Covington) [1421765]
+- net: add recursion limit to GRO (Torez Smith) [1422645]
+- mm: remove gup_flags FOLL_WRITE games from __get_user_pages() (Torez Smith) [1422636]
+
 * Wed Oct 12 2016 Mark Langsdorf <mlangsdo@redhat.com> [4.5.0-15.el7]
 - [redhat] configs: disable CPPC (Mark Langsdorf) [1382023]
 

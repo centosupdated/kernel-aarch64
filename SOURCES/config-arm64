@@ -207,6 +207,8 @@ CONFIG_PINCTRL_QDF2XXX=y
 # CONFIG_I2C_QUP is not set
 # CONFIG_USB_EHCI_MSM is not set
 # CONFIG_CRYPTO_DEV_QCE is not set
+CONFIG_QCOM_FALKOR_ERRATUM_E1003=y
+CONFIG_QCOM_FALKOR_ERRATUM_E1009=y
 
 # busted build for various reasons
 #  uses pci_* for some reason to allocate DMA buffers

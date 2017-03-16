@@ -8,8 +8,8 @@ GITID:= $(shell git log --max-count=1 --pretty=format:%H)
 RPMVERSION:=4.5.0
 # marker is git tag which we base off of for exporting patches
 MARKER:=v4.5.0
-PREBUILD:=
-BUILD:=15
+PREBUILD:=15.2.
+BUILD:=1
 DIST:=.el7
 SPECFILE:=kernel-aarch64.spec
 RPM:=$(REDHAT)/rpm
