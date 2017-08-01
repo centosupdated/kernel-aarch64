@@ -11,7 +11,7 @@ Summary: The Linux kernel
 %global released_kernel 1
 
 %define rpmversion 4.5.0
-%define pkgrelease 15.2.1.el7
+%define pkgrelease 15.4.2.el7
 
 # allow pkg_release to have configurable %{?dist} tag
 %define specrelease %%SPECRELEASE%%
@@ -1412,6 +1412,12 @@ fi
 %kernel_variant_files %{with_debug} kernel-debug debug
 
 %changelog
+* Wed Mar 22 2017 Mark Langsdorf <mlangsdo@redhat.com> [4.5.0-15.4.2.el7]
+- [redhat] Release 7.3.4 z-stream (Mark Langsdorf)
+- arm64: KVM: pmu: Fix AArch32 cycle counter access (Wei Huang) [1432549]
+- tty: n_hdlc: get rid of racy n_hdlc.tbuf (Mark Langsdorf) [1431127]
+- TTY: n_hdlc, fix lockdep false positive (Mark Langsdorf) [1431127]
+
 * Thu Feb 16 2017 Mark Langsdorf <mlangsdo@redhat.com> [4.5.0-15.2.1.el7]
 - [redhat] Shift numbering to -15.2.X for RHELSA 7.3.2 z-stream (Mark Langsdorf)
 - redhat: config: arm64: Configure mlx5 for Ethernet (Christopher Covington) [1413108]
